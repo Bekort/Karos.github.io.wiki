@@ -1,3 +1,3 @@
- #<kbd> Ахмадалиев Улугбек Аброрович </kbd>
+<h1> Ахмадалиев Улугбек Аброрович </h1>
 ## ссылка на репозиторий - https://github.com/Bekort/Karos.github.io
 ### ссылка на профиль - https://github.com/Bekort
